@@ -9,8 +9,8 @@
         }
 
         .text {
-          width: 400px;
-          animation: typing 1.5s steps(9), blink .5s step-end infinite alternate;
+          width: 12ch;
+          animation: typing 1.5s steps(12), blink .5s step-end infinite alternate;
           white-space: nowrap;
           overflow: hidden;
           border-right: 3px solid;
