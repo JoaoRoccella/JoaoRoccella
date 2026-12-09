@@ -9,7 +9,7 @@
         }
 
         .text {
-          width: 100%;
+          width: 400px;
           animation: typing 1.5s steps(9), blink .5s step-end infinite alternate;
           white-space: nowrap;
           overflow: hidden;
