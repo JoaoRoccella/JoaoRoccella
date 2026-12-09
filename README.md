@@ -1,3 +1,7 @@
+<div align="center">
+  <img src="https://github-readme-streak-stats-tau-sooty.vercel.app?user=JoaoRoccella&theme=transparent&hide_border=true&locale=pt_BR&mode=weekly&card_height=200" alt="GitHub Streak" />
+</div>
+
 ### Olá, pessoal!
 <p align="justify">Sou o João Marcos, instrutor no <strong>SENAI São Paulo</strong> atuante no curso Técnico de <strong>Desenvolvimento de Sistemas</strong> do itinerário formativo do Novo Ensino Médio na Escola e Faculdade <strong><a href="https://sp.senai.br/cursos/0/tecnologia-da-informacao-e-informatica?unidade=113" target="_blank">SENAI "Conde José Vicente de Azevedo"</a></strong>. Minha missão aqui é te ajudar a transformar sua curiosidade em habilidades e orientar sua carreira em Tecnologia!</p> <p align="justify">Durante o curso, vamos explorar juntos o desenvolvimento de aplicações utilizando as principais técnicas e ferramentas da indústria de software. Mais do que codar, você vai aprender a resolver problemas, trabalhar em equipe e se preparar para os desafios do mercado de trabalho.</p>
 
@@ -23,7 +27,7 @@
 
 <br><br>
 
-<div style="display: inline_block" align="center">
+<!-- <div style="display: inline_block" align="center">
   <img align="center" height="40" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg">
   <img align="center" height="40" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bash/bash-original.svg">
   <img align="center" height="40" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg">
@@ -38,14 +42,10 @@
   <img align="center" height="40" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/googlecloud/googlecloud-original.svg">
   <img align="center" height="40" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/ubuntu/ubuntu-plain.svg">
   <img align="center" height="40" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/windows8/windows8-original.svg">
-</div>
+</div> -->
 
 <br><br>
-<div align="center">
-  <a href="#">
-    <img src="https://github-readme-streak-stats.herokuapp.com?user=JoaoRoccella&theme=transparent&hide_border=true&locale=pt_BR&exclude_days=Sun%2CSat&card_width=560" alt="GitHub Streak">
-  </a>
-</div>
+
 
 <br><br>
 
