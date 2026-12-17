@@ -6,7 +6,7 @@
 
 <div align="center">
   <a href="https://www.sp.senai.br/cursos/0/tecnologia-da-informacao-e-informatica?unidade=113" target="_blank">
-    <img src="https://img.shields.io/badge/SENAI_SP-Instrutor_de_TI-5673f1?style=for-the-badge&logo=googlescholar&logoColor=white" alt="SENAI SP" />
+    <img src="https://img.shields.io/badge/SENAI–SP-Instrutor_de_TI-5673f1?style=for-the-badge&logo=googlescholar&logoColor=white&color=ff0000" alt="SENAI-SP" />
   </a>
   <a href="https://www.linkedin.com/in/joaoroccella" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-Conectar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
